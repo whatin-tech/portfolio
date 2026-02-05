@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dushyant Saini | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Dushyant Saini - Aspiring Computer Science Engineer, Web Developer & Automation Specialist. Explore the digital orbit.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Smooth Scroll & Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="orbit-loader">
+            <div class="inner-orbit"></div>
+            <div class="outer-orbit"></div>
+        </div>
+    </div>
+
+    <canvas id="starfield"></canvas>
+
+    <header>
+        <nav>
+            <div class="logo">DS<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="panel">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="glitch-text" data-text="DUSHYANT SAINI">DUSHYANT SAINI</h1>
+                    <p class="subtitle">Aspiring Computer Science Engineer</p>
+                    <p class="tagline">Web Developer & Automation Specialist</p>
+                    <div class="cta-container">
+                        <a href="#projects" class="btn primary-btn">Explore My Orbit</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="profile-container">
+                        <div class="profile-glow"></div>
+                        <!-- Placeholder for Dushyant's image -->
+                        <div class="profile-img" style="background-image: url('image/dushyantsaini.jpg');"></div>
+                    </div>
+
+                    <div class="orbiting-icons">
+                        <div class="orb item-html"><i class="fab fa-html5"></i></div>
+                        <div class="orb item-js"><i class="fab fa-js"></i></div>
+                        <div class="orb item-n8n"><i class="fas fa-robot"></i></div>
+                        <div class="orb item-git"><i class="fab fa-git-alt"></i></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <p>Scroll to Explore</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="panel">
+            <div class="section-container">
+                <h2 class="section-title">THE GRAVITY WELL</h2>
+                <div class="about-content">
+                    <div class="gravity-text">
+                        <p class="highlight">Result-oriented CSE student with a strong focus on Web Development and
+                            Automation.</p>
+                        <p>Passionate about building scalable solutions and optimizing processes. I thrive at the
+                            intersection of clean code and efficient logic, constantly pushing the boundaries of what's
+                            possible in the digital realm.</p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">2+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="panel">
+            <div class="section-container">
+                <h2 class="section-title">SKILL CONSTELLATIONS</h2>
+                <div class="skills-universe">
+                    <div class="constellation web-const">
+                        <h3>Web Development</h3>
+                        <div class="skill-nodes">
+                            <div class="node" data-skill="HTML/CSS">HTML/CSS</div>
+                            <div class="node" data-skill="JavaScript">JavaScript</div>
+                            <div class="node" data-skill="Tailwind">Tailwind</div>
+                        </div>
+                    </div>
+                    <div class="constellation auto-const">
+                        <h3>Automation</h3>
+                        <div class="skill-nodes">
+                            <div class="node" data-skill="N8N">N8N</div>
+                            <div class="node" data-skill="Python">Python</div>
+                            <div class="node" data-skill="APIs">APIs</div>
+                        </div>
+                    </div>
+                    <div class="constellation devops-const">
+                        <h3>DevOps & Hosting</h3>
+                        <div class="skill-nodes">
+                            <div class="node" data-skill="Hostinger">Hostinger</div>
+                            <div class="node" data-skill="Netlify">Netlify</div>
+                            <div class="node" data-skill="Firebase">Firebase</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="panel">
+            <div class="section-container">
+                <h2 class="section-title">PROJECT LAUNCHES</h2>
+                <div class="projects-grid">
+                    <div class="project-card featured">
+                        <div class="project-info">
+                            <span class="badge">Featured</span>
+                            <h3>Whatin.in</h3>
+                            <p class="proj-desc">Educational Resource Platform for AKTU Students.</p>
+                            <div class="impact-metrics">
+                                <div class="metric">
+                                    <span class="m-val">1.5K+</span>
+                                    <span class="m-lab">Users</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="m-val">200+</span>
+                                    <span class="m-lab">Resources</span>
+                                </div>
+                            </div>
+                            <div class="tech-stack">
+                                <span>HTML</span> <span>CSS</span> <span>JS</span> <span>Firebase</span>
+                            </div>
+                            <a href="https://whatin.in" target="_blank" class="btn-link">Launch Site <i
+                                    class="fas fa-external-link-alt"></i></a>
+                        </div>
+                        <div class="project-visual">
+                            <!-- Placeholder for project screenshot -->
+                            <div class="project-img-box">
+                                <div class="project-img" style="background-image: url('image/whatin.png');">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="panel">
+            <div class="section-container">
+                <h2 class="section-title">MILESTONE MARKERS</h2>
+                <div class="achievements-wrapper">
+                    <!-- Google Search Impact -->
+                    <div class="impact-featured">
+                        <div class="impact-visual">
+                            <div class="image-frame">
+                                <img src="image/google search acchivement.png" alt="Google Search Console Milestone">
+                                <div class="frame-glow"></div>
+                            </div>
+                        </div>
+                        <div class="impact-text">
+                            <h3>Driving Organic Growth for Whatin.in</h3>
+                            <p>Celebrated a key SEO milestone with <strong>200+ organic clicks</strong> from Google
+                                Search in the past 28 days for Whatin.in, demonstrating practical understanding of web
+                                visibility and user acquisition.</p>
+                            <div class="impact-meta">
+                                <span><i class="fas fa-chart-line"></i> SEO Mastery</span>
+                                <span><i class="fas fa-users"></i> Audience Growth</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google Analytics Impact -->
+                    <div class="impact-featured reverse">
+                        <div class="impact-text">
+                            <h3>Analytics-Driven Engagement</h3>
+                            <p>Achieved massive growth on Whatin.in with over <strong>1.3k active users</strong> and
+                                <strong>12,000+ page views</strong>. By analyzing <strong>30k+ event triggers</strong>,
+                                I've optimized the user journey, resulting in a 2,000%+ increase in audience reach
+                                within the last quarter.</p>
+                            <div class="impact-meta">
+                                <span><i class="fas fa-eye"></i> 12k+ Views</span>
+                                <span><i class="fas fa-bolt"></i> 30k Events</span>
+                                <span><i class="fas fa-chart-line"></i> 2k% Growth</span>
+                            </div>
+                        </div>
+                        <div class="impact-visual">
+                            <div class="image-frame">
+                                <img src="image/google_analytics_real.png" alt="Google Analytics Real-time Dashboard">
+                                <div class="frame-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="achievements-grid">
+                        <!-- Academic Distinction -->
+                        <div class="achieve-card academics">
+                            <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h3>Academic Distinctions</h3>
+                            <div class="achieve-item">
+                                <span class="achieve-val">80.88%</span>
+                                <p>High School (CBSE) - Top tier performance building a strong analytical foundation.
+                                </p>
+                            </div>
+                            <div class="achieve-item">
+                                <span class="achieve-val">6.44 CGPA</span>
+                                <p>B.Tech CSE - Consistent academic performance across technical domains.</p>
+                            </div>
+                        </div>
+
+                        <!-- Skill Validation -->
+                        <div class="achieve-card skill-validation">
+                            <div class="card-icon"><i class="fas fa-award"></i></div>
+                            <h3>Certifications & Skill Validation</h3>
+                            <ul class="achieve-list">
+                                <li><strong>Mastery:</strong> N8N Automation, Hostinger, Vercel & Netlify.</li>
+                                <li><strong>Certification:</strong> Responsive Web Design - FreeCodeCamp.</li>
+                            </ul>
+
+                            <div class="floating-icons">
+                                <div class="mini-orb"><i class="fas fa-robot"></i></div>
+                                <div class="mini-orb"><i class="fas fa-cloud"></i></div>
+                                <div class="mini-orb"><i class="fab fa-free-code-camp"></i></div>
+                            </div>
+
+                            <a href="#" class="btn credential-btn">View Full Credentials & Analytics Report</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="panel">
+            <div class="section-container">
+                <h2 class="section-title">SIGNAL TRANSMISSION</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Connect with Me</h3>
+                        <p>Interested in collaboration or just want to say hi? My signals are always open.</p>
+                        <div class="contact-links">
+                            <a href="mailto:dushyantsaini.whatin@gmail.com" class="c-link"><i
+                                    class="fas fa-envelope"></i>
+                                Email</a>
+                            <a href="https://github.com/crazy-develop" target="_blank" class="c-link"><i
+                                    class="fab fa-github"></i> GitHub</a>
+                            <a href="https://www.linkedin.com/in/dushyant-saini-6384a532b" target="_blank"
+                                class="c-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                    <form class="contact-form" action="https://formspree.io/f/mblzwbpl" method="POST">
+                        <div class="input-group">
+                            <input type="text" id="name" name="name" required placeholder="Name">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" required placeholder="Email">
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" name="message" required
+                                placeholder="Broadcasting message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn pulse">Send Signal</button>
+                    </form>
+                </div>
+            </div>
+            <footer class="minimal-footer">
+                <p>&copy; 2026 Dushyant Saini. Engineered with passion.</p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
